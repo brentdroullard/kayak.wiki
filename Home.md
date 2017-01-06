@@ -1,4 +1,4 @@
-Welcome to the kayak wiki!
+![](AnImageFile.png)Welcome to the kayak wiki!
 
 
 ***

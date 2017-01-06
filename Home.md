@@ -3,4 +3,4 @@ Welcome to the kayak wiki!
 
 ***
 
-![](kayak/AnImageFile.png)
+![](https://github.com/brentdroullard/kayak/AnImageFile.png)

@@ -8,5 +8,5 @@ This is my second page.
 **Testing another list**
 
 1. one
-2. two
-3. three
+1. two
+1. three

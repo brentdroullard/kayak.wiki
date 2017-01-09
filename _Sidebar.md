@@ -1,3 +1,4 @@
 # Index
 
-## [Home](https://github.com/brentdroullard/kayak/wiki)
+## [Kayak](https://github.com/brentdroullard/kayak/wiki)
+## [Sloop](https://github.com/brentdroullard/sloop/wiki)
